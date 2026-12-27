@@ -128,6 +128,14 @@ Status values: **Corrected** (fixed in the current documents) · **Open** (ackno
 **Evidence.** ILO (2020) for the regional framing.
 **Status.** **Open.**
 
+## A16 — Male and female participation rates drawn from two different instruments
+
+**Problem.** Several documents put female participation (24.4%, from NLSS IV 2022/23) beside male participation of 53.7%, which is the ILO **modelled** estimate for 2024 — not the survey figure of 52.7%.
+**Why it is wrong.** It is precisely the error this project criticises elsewhere: two instruments, two reference years, one sentence, and an implied gap of 29.3 points where the same-instrument gap is 28.3. The direction of the finding is unaffected, but a reader who checks the numbers would find the project committing its own documented mistake.
+**Correction.** The paired figure is now 52.7% (NLSS IV, Table 13.9), giving a 28.3 point gap consistent with every other table. The modelled 53.7% is retained in `Verified_Statistics.csv` as ST72, labelled as model-based and used only where explicitly identified as such. Charts, recommendations and the summary were updated; the deck's recommendation slide was corrected from 53.7% to 52.7%.
+**Evidence.** NSO (2024), Table 13.9 (male LFPR 52.7%, female 24.4%); World Bank/ILO modelled estimate ST72 (male 53.7%, female 27.65%).
+**Status.** Corrected.
+
 ---
 
 ## Unresolved items carried forward

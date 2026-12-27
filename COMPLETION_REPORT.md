@@ -13,10 +13,10 @@ This report says what exists, what it claims, what is unfinished, and what only 
 
 | Deliverable | Where | State |
 |---|---|---|
-| Research paper, 23 sections, ~13,400 words, 6 figures, 21 APA references | `05_Research_Paper/Complete_Research_Paper.md` | Complete draft, proofread against the data |
+| Research paper, 23 sections, ~13,450 words, 8 figures, 21 APA references | `05_Research_Paper/Complete_Research_Paper.md` | Complete draft, proofread against the data |
 | Statistics register — 78 rows | `03_Data_and_Statistics/Verified_Statistics.csv` | Complete, 11 rows pending a table check |
 | Source register — 20 sources | `08_References/Source_Register.csv` | Complete |
-| Charts — 6 figures, reproducible from code | `03_Data_and_Statistics/Charts/` | Complete |
+| Charts — 8 figures, reproducible from code | `03_Data_and_Statistics/Charts/` | Complete |
 | Data dictionary and comparability notes | `03_Data_and_Statistics/Data_Dictionary.md` | Complete |
 | Proposal v2 and objectives O1–O9 | `01_Research_Proposal/` | Complete |
 | Literature review and source analysis | `02_Literature_Review/` | Complete |
@@ -24,7 +24,7 @@ This report says what exists, what it claims, what is unfinished, and what only 
 | Findings F1–F10 and critical analysis | `06_Analysis/` | Complete |
 | Recommendations R1–R8 | `06_Analysis/Recommendations.md` | Complete, deliberately uncosted |
 | References, APA 7th | `08_References/References.md` | Complete, round-trip checked |
-| Limitations (19), corrections (15), QC report | `09_Research_Audit/` | Complete |
+| Limitations (19), corrections (16), QC report | `09_Research_Audit/` | Complete |
 | Progress journal and decision log (12 decisions) | `10_Research_Journal/` | Complete |
 | Presentation, 18 slides | Google Slides + `07_Presentation/Presentation_Outline.md` | Slides built; author's visual check pending |
 | Research dashboard, 10 sections | Notion | Complete |

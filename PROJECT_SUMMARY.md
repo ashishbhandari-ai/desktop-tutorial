@@ -16,17 +16,17 @@ A Grade 11 economics research project asking what the relationship is between yo
 
 | Deliverable | Location | Size / state |
 |---|---|---|
-| Research paper | `05_Research_Paper/Complete_Research_Paper.md` | 23 sections, ~13,400 words, 6 embedded figures, 21 APA references, Appendices A–E |
+| Research paper | `05_Research_Paper/Complete_Research_Paper.md` | 23 sections, ~13,450 words, 8 embedded figures, 21 APA references, Appendices A–E |
 | Statistics register | `03_Data_and_Statistics/Verified_Statistics.csv` | 78 rows, each with indicator, value, unit, period, geography, source, definition note, verification status |
 | Source register | `08_References/Source_Register.csv` | 20 sources with URL, data period, type, tier, status, access date |
 | Data dictionary | `03_Data_and_Statistics/Data_Dictionary.md` | Field-by-field definitions, the three verification statuses, 8 comparability traps, derived-figure arithmetic |
-| Charts | `03_Data_and_Statistics/Charts/fig1–fig6` + `make_charts.py` | Six figures, regenerated from the CSV by one command |
+| Charts | `03_Data_and_Statistics/Charts/fig1–fig8` + `make_charts.py` | Eight figures, regenerated from the CSV by one command |
 | Proposal and objectives | `01_Research_Proposal/` | Proposal v2 (revised after the data contradicted the hypothesis) + objectives O1–O9 with completion tests |
 | Literature review | `02_Literature_Review/` | Six themes with critiques, per-source strengths and limits, five open gaps |
 | Methodology | `04_Methodology/` | Method chapter, 16-question survey, two interview guides, consent script, six recording templates, analysis plan |
 | Findings and analysis | `06_Analysis/` | Ten findings graded A–D by evidential strength, critical analysis, eight recommendations |
 | References | `08_References/References.md` | 21 APA 7th entries, checked in both directions against the text |
-| Audit | `09_Research_Audit/` | 15 corrections (A01–A15), 19 limitations (L1–L19), QC report |
+| Audit | `09_Research_Audit/` | 16 corrections (A01–A16), 19 limitations (L1–L19), QC report |
 | Journal | `10_Research_Journal/` | Dated progress log, 12 decisions (D01–D12) with alternatives rejected |
 | Presentation | Google Slides | 18 slides, 16:9, speaker notes in `07_Presentation/` |
 | Dashboard | Notion | 10 sections: overview, objectives, literature, sources, progress, journal, decisions, data, tasks, checklist |
@@ -68,7 +68,7 @@ Everything below is in `03_Data_and_Statistics/Verified_Statistics.csv` with an 
 | Overall unemployment (15+) | 12.6% | National rate | Not comparable to the 11.4% NLFS 2017/18 figure |
 | Youth labour-force participation | ~26.5% | Share of all 15–24-year-olds in the labour force | **Pending table check** |
 | National participation | ~37% | All ages 15+ | ILO modelled estimate is 39.75% — different method |
-| Female participation | 24.4% | Against 53.7% for men | Gap is participation, not job-seeking |
+| Female participation | 24.4% | Against 52.7% for men (same survey) | Gap is participation, not job-seeking |
 | Madhesh female participation | 16.5% | Lowest in the country | Male LFPR there is 54.9% |
 | Unemployed, ages 25–44 / 45–64 | 11.5% / 7.5% | Risk falls with age | 45–64 recorded elsewhere as 8.0% — unresolved |
 | Poorest / richest consumption quintile | 17.2% / 8.5% | Unemployment falls with income | **Pending table check** |
@@ -212,9 +212,9 @@ After that, anyone with the link sees a README that explains the project in two 
 ### What to show, in what order (a 3-minute tour)
 
 1. **README** — the question, the three findings, the folder map. Thirty seconds.
-2. **`05_Research_Paper/Complete_Research_Paper.md`** — scroll the section headings, do not read it aloud. "23 sections, 13,400 words."
+2. **`05_Research_Paper/Complete_Research_Paper.md`** — scroll the section headings, do not read it aloud. "23 sections, 13,450 words, eight figures."
 3. **`03_Data_and_Statistics/Verified_Statistics.csv`** — open the raw file. "Every number in the paper is one row here: source, year, data period, and a verification status."
-4. **`09_Research_Audit/Mistakes_and_Corrections.md`** — this is the slide that wins interviews. "Here are fifteen things I got wrong and how I fixed them."
+4. **`09_Research_Audit/Mistakes_and_Corrections.md`** — this is the slide that wins interviews. "Here are sixteen things I got wrong and how I fixed them."
 5. **The deck** — the 18-slide Google Slides link. Four findings slides.
 
 Then stop. Let them ask.

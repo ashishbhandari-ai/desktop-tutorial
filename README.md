@@ -17,7 +17,11 @@ A secondary-research economics project for Grade 11, by **Ashish Bhandari**.
 | How the study was done, and what it cannot do | `04_Methodology/Research_Methodology.md` + `09_Research_Audit/Research_Limitations.md` |
 | What went wrong and what was corrected | `09_Research_Audit/Mistakes_and_Corrections.md` |
 | The slides | `07_Presentation/Presentation_Outline.md` (deck is in Google Slides) |
+| Definitions of every term, with official sources | `03_Data_and_Statistics/Definitions_Checklist.md` |
+| What each hypothesis predicted and what happened to it | `06_Analysis/Hypothesis_Evidence_Map.md` |
+| The reading trail, week by week | `10_Research_Journal/Evidence_Log.md` |
 | What is still unfinished | `COMPLETION_REPORT.md` |
+| Text to reuse in an application | `APPLICATION_BLURB.md` |
 
 ---
 
@@ -27,19 +31,36 @@ A secondary-research economics project for Grade 11, by **Ashish Bhandari**.
 00_Source_Documents_As_Received/   the original uploads, unedited
 01_Research_Proposal/              proposal and objectives (O1–O9)
 02_Literature_Review/              review by theme; source-by-source analysis
-03_Data_and_Statistics/            statistics register, data dictionary, charts, chart code
+03_Data_and_Statistics/            statistics register, data dictionary, definitions, 8 charts
 04_Methodology/                    method, questionnaire, interview guide, templates, analysis plan
 05_Research_Paper/                 the paper, 23 sections
-06_Analysis/                       findings (F1–F10), critical analysis, recommendations
+06_Analysis/                       findings (F1–F10), hypothesis map, critical analysis, recommendations
 07_Presentation/                   speaker outline for the 18-slide deck
 08_References/                     APA 7th reference list, source register
 09_Research_Audit/                 limitations, mistakes and corrections, QC report
-10_Research_Journal/               progress log, decision log
+10_Research_Journal/               progress log, evidence log, decision log
 ```
 
 Files are the canonical copy. Datasets and documents live here in GitHub; the deck lives in Google Slides; project status is tracked in Notion.
 
 ---
+
+## Ten-week progress
+
+| Week | Stage | State |
+|---|---|---|
+| 1 | Read the school brief and the original notebook; set the question; copy source documents verbatim | Done |
+| 2 | NLSS IV labour chapter: age, sex, province, education, quintile; definitions checklist | Done — four figures still pending a table check |
+| 3 | Migration data: permits, destinations, renewals, provinces; the provincial puzzle identified | Done — the causal question withdrawn this week |
+| 4 | Policy: PMEP outcomes, Employment Service Centres, Right to Employment Act, wage comparisons | Done |
+| 5 | Macro context: remittances, growth, firm structure; evidence log closed | Done — remittance/GDP conflict logged, not resolved |
+| 6 | Statistics register built (78 rows); source register (20 sources) | Done |
+| 7 | Charts written as code so every figure regenerates from the CSV | Done — 8 figures |
+| 8 | Paper drafted, 23 sections; proofread against the register | Done |
+| 9 | Audit: 16 corrections, 19 limitations, QC report, decision log | Done |
+| 10 | Deck (18 slides), Notion dashboard, README and completion report | Done — deck layout still to be checked in a browser |
+
+Milestones still open: verifying four figures in NLSS IV Tables 13.8/13.13 (P01–P03), and teacher approval for the exploratory survey (P07). Neither blocks the findings.
 
 ## The three findings that matter
 

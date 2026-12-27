@@ -63,7 +63,7 @@ A decision log. Each entry records the choice made, the alternatives rejected, t
 ## D08 — Charts generated from code, never hand-edited
 
 **Date:** 19 December 2026
-**Decision:** All six figures are produced by `make_charts.py` reading `Verified_Statistics.csv`. No figure is drawn by hand or edited in an image editor.
+**Decision:** All eight figures are produced by `make_charts.py` reading `Verified_Statistics.csv`. No figure is drawn by hand or edited in an image editor.
 **Alternatives rejected:** hand-built charts in a spreadsheet, which cannot be audited.
 **Reason:** A chart that can be regenerated from a script and a CSV can be checked by anyone; a chart edited by hand cannot. This also makes corrections propagate: fixing a number in the CSV fixes the chart.
 **What would reverse it:** nothing.

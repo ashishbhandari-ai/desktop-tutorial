@@ -195,6 +195,68 @@ footer(fig, "Sources: MoLESS notice 2082/04/05 (S12); Kantipur reporting on Qata
 fig.savefig(os.path.join(OUT, "fig6_wage_gap.png"), facecolor="white")
 plt.close(fig)
 
+
+# ---------------------------------------------------------------- Figure 7
+fig, ax = plt.subplots(figsize=(8.2, 4.3))
+fig.subplots_adjust(left=0.24, right=0.96, top=0.70, bottom=0.18)
+places = ["Kathmandu Valley (urban)", "Bagmati Province", "Nepal (national)", "Sudurpashchim Province"]
+emp = [48.3, 40.7, 32.4, 24.4]
+lfpr = [52.3, 45.1, 37.1, 27.9]
+rows = list(range(len(places)))
+h = 0.34
+ax.barh([r + h / 2 for r in rows], lfpr, height=h, color=NAVY, label="In the labour force (LFPR)")
+ax.barh([r - h / 2 for r in rows], emp, height=h, color=LIGHT, label="Employed")
+for r, (e, l) in enumerate(zip(emp, lfpr)):
+    ax.text(l + 0.9, r + h / 2, f"{l}%", va="center", fontsize=9, color=NAVY, fontweight="bold")
+    ax.text(e + 0.9, r - h / 2, f"{e}%", va="center", fontsize=9, color=GREY)
+ax.set_yticks(rows)
+ax.set_yticklabels(places, fontsize=9.5)
+ax.invert_yaxis()
+ax.set_xlim(0, 64)
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+ax.spines["left"].set_color(LIGHT)
+ax.xaxis.grid(True, color=LIGHT, linewidth=0.8)
+ax.set_axisbelow(True)
+ax.tick_params(length=0)
+ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, p: f"{v:.0f}%"))
+ax.legend(loc="lower right", fontsize=8.5, frameon=False)
+title(fig, "Opportunity is concentrated: 16.3 points between best and worst province",
+      "Share of population aged 15+, NLSS IV 2022/23. Employment and participation move together.")
+footer(fig, "Source: NSO, NLSS IV 2022/23, Table 13.10. Data: ST10, ST11, ST20-ST23. Provincial unemployment: see A05.")
+fig.savefig(os.path.join(OUT, "fig7_provincial_participation.png"), facecolor="white")
+plt.close(fig)
+
+# ---------------------------------------------------------------- Figure 8
+fig, ax = plt.subplots(figsize=(7.6, 4.2))
+fig.subplots_adjust(left=0.10, right=0.97, top=0.70, bottom=0.20)
+groups = ["Nepal\n(all provinces)", "Madhesh Province\n(largest gap)"]
+male = [52.7, 54.9]
+female = [24.4, 16.5]
+x = [0, 1]
+w = 0.30
+ax.bar([i - w / 2 for i in x], male, width=w, color=NAVY, label="Male LFPR")
+ax.bar([i + w / 2 for i in x], female, width=w, color=CRIMSON, label="Female LFPR")
+for i, (m, f) in enumerate(zip(male, female)):
+    ax.text(i - w / 2, m + 1.0, f"{m}%", ha="center", fontsize=10, fontweight="bold", color=NAVY)
+    ax.text(i + w / 2, f + 1.0, f"{f}%", ha="center", fontsize=10, fontweight="bold", color=CRIMSON)
+    gap = round(m - f, 1)
+    ax.annotate("", xy=(i + w / 2, f), xytext=(i + w / 2, m),
+                arrowprops=dict(arrowstyle="<->", color=GREY, lw=1.1))
+    ax.text(i + w / 2 + 0.055, (m + f) / 2, f"gap\n{gap} pts", fontsize=8.5, color=GREY,
+            va="center", ha="left")
+ax.set_xticks(x)
+ax.set_xticklabels(groups, fontsize=10)
+ax.set_xlim(-0.5, 1.75)
+style(ax, "Labour force participation rate (% of population 15+)", 64)
+ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, p: f"{v:.0f}%"))
+ax.legend(loc="upper left", fontsize=8.5, frameon=False, ncol=2)
+title(fig, "The deepest divide is participation, not unemployment",
+      "Madhesh's male participation is above the national average; its female participation is the lowest in the country.")
+footer(fig, "Source: NSO, NLSS IV 2022/23, Ch. 13, Table 13.9. Data: ST16-ST19. The 53.7% male rate in some sources is ILO modelled (audit A16).")
+fig.savefig(os.path.join(OUT, "fig8_gender_participation_gap.png"), facecolor="white")
+plt.close(fig)
+
 print("charts written to", OUT)
 for f in sorted(os.listdir(OUT)):
     print(" -", f, os.path.getsize(os.path.join(OUT, f)) // 1024, "KB")

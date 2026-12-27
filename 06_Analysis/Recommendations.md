@@ -52,7 +52,7 @@ The evidence base is in `05_Research_Paper/Complete_Research_Paper.md`, Chapter 
 ## R4 — Treat female labour-force participation as the largest growth lever
 
 **Actor:** federal, provincial and local governments; employers
-**Evidence:** Female LFPR 24.4 per cent against 53.7 per cent modelled for men; Madhesh female LFPR 16.5 per cent; women are already about as educated as men.
+**Evidence:** Female LFPR 24.4 per cent against 52.7 per cent for men in the same survey; Madhesh female LFPR 16.5 per cent; women are already about as educated as men.
 **Action:** Childcare provision, safe transport, and flexible work arrangements — not more education spending, because the education gap is largely closed.
 **Cost:** High, and mostly recurrent (childcare and transport are ongoing costs, not capital projects).
 **Risk:** Interventions designed nationally will miss locally specific barriers; Madhesh's pattern differs from Bagmati's.
