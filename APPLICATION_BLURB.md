@@ -23,13 +23,13 @@ Designed and completed a secondary-research study using National Statistics Offi
 
 ## 120 words — an application short answer
 
-I wanted to test something everyone in Nepal repeats: that young people migrate because they cannot find work. Using NLSS IV 2022/23, labour-permit records and central-bank data, I found that unemployment is high (22.7%) but sits on a labour force of only about 26.5% of young people, that unemployment *falls* as education and income rise, and that the province with the weakest labour market sends among the fewest migrants. That last finding changed my conclusion: leaving costs money and requires a network, so migration responds to the wage gap and to who can afford to go — not simply to joblessness. Everything is traceable: 78 statistics, 20 sources, and a written record of the fifteen things I got wrong.
+I wanted to test something everyone in Nepal repeats: that young people migrate because they cannot find work. Using NLSS IV 2022/23, labour-permit records and central-bank data, I found that unemployment is high (22.7%) but sits on a labour force of only about 26.5% of young people, that unemployment *falls* as education and income rise, and that the province with the weakest labour market sends among the fewest migrants. That last finding changed my conclusion: leaving costs money and requires a network, so migration responds to the wage gap and to who can afford to go — not simply to joblessness. Everything is traceable: 78 statistics, 20 sources, and a written record of the sixteen things I got wrong.
 
 ## 200 words — a personal statement paragraph
 
 My project began with a claim I had heard all my life and had never checked: that Nepal's youth leave because there is no work. I spent ten weeks checking it. The first surprise was that the statistic everyone quotes — graduate unemployment at three times the rate for unskilled workers — comes from a study of 15–29-year-olds on pre-2018 data, and that the current national survey shows the opposite: 18.1% unemployment among people with basic schooling, 6.3% among bachelor's degree holders. The second surprise was structural. If unemployment drove migration, Sudurpashchim — the province with the worst labour outcomes — would send the most people. It sends among the fewest, because leaving costs money and requires someone already there.
 
-What I learned was less about Nepal than about evidence. I built a register so that every number in my paper carried a source, a data period and a verification status; four figures failed that test and are still flagged. I kept a log of fifteen corrections, including the reversal of my own hypothesis, because a project that shows no corrections is either lucky or not being honest. The paper is 13,400 words and has not been reviewed by anyone but me — which is exactly why I can tell you precisely which four numbers would need checking before anyone else relied on it.
+What I learned was less about Nepal than about evidence. I built a register so that every number in my paper carried a source, a data period and a verification status; four figures failed that test and are still flagged. I kept a log of sixteen corrections, including the reversal of my own hypothesis, because a project that shows no corrections is either lucky or not being honest. The paper is 13,400 words and has not been reviewed by anyone but me — which is exactly why I can tell you precisely which four numbers would need checking before anyone else relied on it.
 
 ---
 
@@ -40,7 +40,7 @@ What I learned was less about Nepal than about evidence. I built a register so t
 - Wrote reproducible Python/matplotlib code so all six figures regenerate from the dataset by a single command.
 - Distinguished correlation from causation: withdrew the original causal question after establishing that no Nepali dataset links pre-migration employment status to the migration decision, and proposed the data collection that would answer it.
 - Tested and rejected the project's own starting hypothesis, and documented the rejection rather than removing it.
-- Maintained a research audit of 15 corrections and 19 limitations, and a decision log recording 12 methodological choices with the alternatives rejected.
+- Maintained a research audit of 16 corrections and 19 limitations, and a decision log recording 12 methodological choices with the alternatives rejected.
 
 ## What this project demonstrates, if you are asked
 
@@ -49,7 +49,7 @@ What I learned was less about Nepal than about evidence. I built a register so t
 | Source criticism | Three-level verification status; four figures flagged as unverified rather than used quietly |
 | Statistical literacy | Unemployment vs participation vs NEET; three incompatible informality measures handled side by side |
 | Research design | Primary instruments designed, piloted on paper, and honestly not administered |
-| Integrity | 15 corrections including a reversed hypothesis; a stated list of what would falsify the argument |
+| Integrity | 16 corrections including a reversed hypothesis; a stated list of what would falsify the argument |
 | Communication | 18-slide deck; a 13,400-word paper with six figures; a README a non-specialist can follow |
 | Reproducibility | Charts generated from the CSV by script, not drawn by hand |
 

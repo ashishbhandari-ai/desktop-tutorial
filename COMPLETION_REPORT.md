@@ -24,7 +24,7 @@ This report says what exists, what it claims, what is unfinished, and what only 
 | Findings F1–F10 and critical analysis | `06_Analysis/` | Complete |
 | Recommendations R1–R8 | `06_Analysis/Recommendations.md` | Complete, deliberately uncosted |
 | References, APA 7th | `08_References/References.md` | Complete, round-trip checked |
-| Limitations (19), corrections (15), QC report | `09_Research_Audit/` | Complete |
+| Limitations (19), corrections (16), QC report | `09_Research_Audit/` | Complete |
 | Progress journal and decision log (12 decisions) | `10_Research_Journal/` | Complete |
 | Presentation, 18 slides | Google Slides + `07_Presentation/Presentation_Outline.md` | Slides built; author's visual check pending |
 | Research dashboard, 10 sections | Notion | Complete |
