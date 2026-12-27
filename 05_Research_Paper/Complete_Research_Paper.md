@@ -339,7 +339,15 @@ The youth participation figure of about 26.5 per cent deserves emphasis. It mean
 
 The unemployment gap between women and men is 3.4 percentage points. The participation gap is 28.3 points nationally, and 38.4 points in Madhesh — where male participation is actually *above* the national male average. If Madhesh's male participation is better than average while its female participation is the worst in the country, then the province's labour market problem cannot be reduced to "underdevelopment". Something specific is keeping women out, and the candidate explanations — unpaid care work, mobility and safety constraints, education, social norms around paid work outside the home — are testable but are not tested here.
 
-Geographically, the spread is wider still. Bagmati has the highest employment rate (40.7 per cent) and participation rate (45.1 per cent); Sudurpashchim the lowest (24.4 per cent and 27.9 per cent). That is a 16.3 percentage point gap in employment between two provinces of the same country. The Kathmandu Valley, as an analytical domain, has the lowest unemployment rate in Nepal at 7.6 per cent (NSO, 2024, as reported) — less than a third of the rate in many rural areas.
+![Labour force participation by sex, Nepal and Madhesh](../03_Data_and_Statistics/Charts/fig8_gender_participation_gap.png)
+
+*Participation by sex: a 28.3 point national gap, 38.4 points in Madhesh. Source: NSO (2024), Table 13.9; data rows ST16–ST23.*
+
+Geographically, the spread is wider still. Bagmati has the highest employment rate (40.7 per cent) and participation rate (45.1 per cent); Sudurpashchim the lowest (24.4 per cent and 27.9 per cent). That is a 16.3 percentage point gap in employment between two provinces of the same country.
+
+![Employment and participation by province](../03_Data_and_Statistics/Charts/fig7_provincial_participation.png)
+
+*Employment and participation by province, against the national rate. Source: NSO (2024), Table 13.10; data rows ST10, ST11, ST20–ST23. Provincial unemployment rates remain unverified: see A05.* The Kathmandu Valley, as an analytical domain, has the lowest unemployment rate in Nepal at 7.6 per cent (NSO, 2024, as reported) — less than a third of the rate in many rural areas.
 
 ### 13.4 Education and income: the finding that inverts the popular story
 
