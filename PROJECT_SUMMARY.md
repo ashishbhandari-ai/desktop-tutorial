@@ -16,11 +16,11 @@ A Grade 11 economics research project asking what the relationship is between yo
 
 | Deliverable | Location | Size / state |
 |---|---|---|
-| Research paper | `05_Research_Paper/Complete_Research_Paper.md` | 23 sections, ~13,400 words, 6 embedded figures, 21 APA references, Appendices A–E |
+| Research paper | `05_Research_Paper/Complete_Research_Paper.md` | 23 sections, ~13,450 words, 8 embedded figures, 21 APA references, Appendices A–E |
 | Statistics register | `03_Data_and_Statistics/Verified_Statistics.csv` | 78 rows, each with indicator, value, unit, period, geography, source, definition note, verification status |
 | Source register | `08_References/Source_Register.csv` | 20 sources with URL, data period, type, tier, status, access date |
 | Data dictionary | `03_Data_and_Statistics/Data_Dictionary.md` | Field-by-field definitions, the three verification statuses, 8 comparability traps, derived-figure arithmetic |
-| Charts | `03_Data_and_Statistics/Charts/fig1–fig6` + `make_charts.py` | Six figures, regenerated from the CSV by one command |
+| Charts | `03_Data_and_Statistics/Charts/fig1–fig8` + `make_charts.py` | Eight figures, regenerated from the CSV by one command |
 | Proposal and objectives | `01_Research_Proposal/` | Proposal v2 (revised after the data contradicted the hypothesis) + objectives O1–O9 with completion tests |
 | Literature review | `02_Literature_Review/` | Six themes with critiques, per-source strengths and limits, five open gaps |
 | Methodology | `04_Methodology/` | Method chapter, 16-question survey, two interview guides, consent script, six recording templates, analysis plan |
@@ -212,7 +212,7 @@ After that, anyone with the link sees a README that explains the project in two 
 ### What to show, in what order (a 3-minute tour)
 
 1. **README** — the question, the three findings, the folder map. Thirty seconds.
-2. **`05_Research_Paper/Complete_Research_Paper.md`** — scroll the section headings, do not read it aloud. "23 sections, 13,400 words."
+2. **`05_Research_Paper/Complete_Research_Paper.md`** — scroll the section headings, do not read it aloud. "23 sections, 13,450 words, eight figures."
 3. **`03_Data_and_Statistics/Verified_Statistics.csv`** — open the raw file. "Every number in the paper is one row here: source, year, data period, and a verification status."
 4. **`09_Research_Audit/Mistakes_and_Corrections.md`** — this is the slide that wins interviews. "Here are sixteen things I got wrong and how I fixed them."
 5. **The deck** — the 18-slide Google Slides link. Four findings slides.

@@ -13,10 +13,10 @@ This report says what exists, what it claims, what is unfinished, and what only 
 
 | Deliverable | Where | State |
 |---|---|---|
-| Research paper, 23 sections, ~13,400 words, 6 figures, 21 APA references | `05_Research_Paper/Complete_Research_Paper.md` | Complete draft, proofread against the data |
+| Research paper, 23 sections, ~13,450 words, 8 figures, 21 APA references | `05_Research_Paper/Complete_Research_Paper.md` | Complete draft, proofread against the data |
 | Statistics register — 78 rows | `03_Data_and_Statistics/Verified_Statistics.csv` | Complete, 11 rows pending a table check |
 | Source register — 20 sources | `08_References/Source_Register.csv` | Complete |
-| Charts — 6 figures, reproducible from code | `03_Data_and_Statistics/Charts/` | Complete |
+| Charts — 8 figures, reproducible from code | `03_Data_and_Statistics/Charts/` | Complete |
 | Data dictionary and comparability notes | `03_Data_and_Statistics/Data_Dictionary.md` | Complete |
 | Proposal v2 and objectives O1–O9 | `01_Research_Proposal/` | Complete |
 | Literature review and source analysis | `02_Literature_Review/` | Complete |

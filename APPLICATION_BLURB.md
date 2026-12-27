@@ -19,7 +19,7 @@ An independent economics research project on youth unemployment and labour migra
 ## 60 words — the CV entry
 
 **Independent Research Project — Youth Unemployment and Foreign Labour Migration in Nepal** (2026)
-Designed and completed a secondary-research study using National Statistics Office, Department of Foreign Employment, Nepal Rastra Bank, ILO and World Bank data. Built a 78-statistic register with source, period and verification status for every figure; wrote a 13,400-word paper with six charts generated from code; maintained a documented audit of 15 corrections and 19 limitations.
+Designed and completed a secondary-research study using National Statistics Office, Department of Foreign Employment, Nepal Rastra Bank, ILO and World Bank data. Built a 78-statistic register with source, period and verification status for every figure; wrote a 13,450-word paper with six charts generated from code; maintained a documented audit of 15 corrections and 19 limitations.
 
 ## 120 words — an application short answer
 
@@ -35,9 +35,9 @@ What I learned was less about Nepal than about evidence. I built a register so t
 
 ## CV bullet points — pick three
 
-- Analysed Nepal's youth labour market from NLSS IV 2022/23 microdata summaries, Department of Foreign Employment permit records and Nepal Rastra Bank statistics; produced a 23-section, 13,400-word research paper.
+- Analysed Nepal's youth labour market from NLSS IV 2022/23 microdata summaries, Department of Foreign Employment permit records and Nepal Rastra Bank statistics; produced a 23-section, 13,450-word research paper with eight figures.
 - Built a 78-row statistics register recording source, publication year, data reference period and a three-level verification status for every figure used; identified and documented four comparability traps between survey instruments.
-- Wrote reproducible Python/matplotlib code so all six figures regenerate from the dataset by a single command.
+- Wrote reproducible Python/matplotlib code so all eight figures regenerate from the dataset by a single command.
 - Distinguished correlation from causation: withdrew the original causal question after establishing that no Nepali dataset links pre-migration employment status to the migration decision, and proposed the data collection that would answer it.
 - Tested and rejected the project's own starting hypothesis, and documented the rejection rather than removing it.
 - Maintained a research audit of 16 corrections and 19 limitations, and a decision log recording 12 methodological choices with the alternatives rejected.
@@ -50,7 +50,7 @@ What I learned was less about Nepal than about evidence. I built a register so t
 | Statistical literacy | Unemployment vs participation vs NEET; three incompatible informality measures handled side by side |
 | Research design | Primary instruments designed, piloted on paper, and honestly not administered |
 | Integrity | 16 corrections including a reversed hypothesis; a stated list of what would falsify the argument |
-| Communication | 18-slide deck; a 13,400-word paper with six figures; a README a non-specialist can follow |
+| Communication | 18-slide deck; a 13,450-word paper with eight figures; a README a non-specialist can follow |
 | Reproducibility | Charts generated from the CSV by script, not drawn by hand |
 
 ## How to describe the AI assistance — say this, exactly
