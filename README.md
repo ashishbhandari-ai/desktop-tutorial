@@ -39,6 +39,8 @@ A secondary-research economics project for Grade 11, by **Ashish Bhandari**.
 08_References/                     APA 7th reference list, source register
 09_Research_Audit/                 limitations, mistakes and corrections, QC report
 10_Research_Journal/               progress log, evidence log, decision log
+11_Launch_Pack/                    publishable article, launch posts, teacher email, R1 one-pager
+big-website/                       interactive data-story site (“2,300 a day”)
 ```
 
 Files are the canonical copy. Datasets and documents live here in GitHub; the deck lives in Google Slides; project status is tracked in Notion.
@@ -77,6 +79,18 @@ Milestones still open: verifying four figures in NLSS IV Tables 13.8/13.13 (P01�
 - **No primary data.** The survey of 20–30 young adults and the teacher interviews are designed, documented, and explicitly **not conducted**. They await teacher approval.
 - **No causal claim.** No Nepali dataset links a person's employment status before migration to the decision to migrate. The paper says so, and says what would be needed to fix it.
 - **No claim of review or publication.** Nothing here has been submitted, published or approved by any institution.
+
+---
+
+## 🌐 Interactive website — “2,300 a day”
+
+The whole argument as a publish-ready data-story site (all 8 charts, a live
+permits counter, a wage-gap calculator, filterable recommendations, and the
+honest audit): **`big-website/index.html`** — serve the repo root and open
+`/big-website/`, or publish `big-website/` via GitHub Pages (see
+`big-website/README.md`). Sharing copy — a WordPress-ready article, launch
+posts, a teacher email and the one-page R1 proposal to DoFE — is in
+**`11_Launch_Pack/`**.
 
 ---
 

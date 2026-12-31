@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why 2,300 people leave Nepal every day — Youth Unemployment &amp; Migration</title>
+<meta name="description" content="A data-story built on a Grade 11 economics research project: 78 sourced statistics on youth unemployment and foreign labour migration in Nepal. The answer is not mainly unemployment.">
+<style>
+:root{
+  --navy:#0e2240; --navy2:#122e57; --red:#c8102e; --red2:#e0234a;
+  --amber:#f5a623; --paper:#f7f5f0; --card:#ffffff; --ink:#16233a;
+  --muted:#5b6b82; --line:#e2ded2; --soft:#eef1f6; --green:#0e7c5b;
+  --radius:18px; --shadow:0 18px 45px rgba(14,34,64,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;color:var(--navy)}
+a{color:var(--red)}
+img{max-width:100%;height:auto}
+/* progress */
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--red),var(--amber));z-index:200;width:0}
+/* nav */
+nav{position:sticky;top:0;z-index:100;background:rgba(14,34,64,.96);backdrop-filter:blur(8px);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:12px 20px;max-width:1180px;margin:auto;flex-wrap:wrap}
+nav .brand{font-weight:800;letter-spacing:.02em;color:#fff;text-decoration:none}
+nav .brand span{color:var(--amber)}
+nav .links{display:flex;gap:14px;flex-wrap:wrap;margin-left:auto}
+nav .links a{color:#dbe6f7;text-decoration:none;font-size:14px;font-weight:600}
+nav .links a:hover{color:#fff}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% -10%,#274a7c 0%,transparent 60%),
+  radial-gradient(700px 400px at -10% 110%,#5c0d1d 0%,transparent 55%),
+  linear-gradient(160deg,var(--navy) 0%,var(--navy2) 60%,#0a1a33 100%);
+  color:#fff;padding:84px 0 64px;position:relative;overflow:hidden}
+.hero .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--amber)}
+.hero h1{color:#fff;font-size:clamp(38px,6vw,68px);margin:16px 0 18px;max-width:900px}
+.hero h1 .hl{color:#ff5c74}
+.hero p.lede{font-size:clamp(18px,2.4vw,23px);color:#d7e3f5;max-width:800px;margin:0 0 30px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:15px;border:2px solid transparent;cursor:pointer}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red2)}
+.btn-ghost{border-color:#8fa8c8;color:#fff;background:transparent}.btn-ghost:hover{border-color:#fff}
+.stat-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;max-width:980px}
+.chip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:16px 18px}
+.chip b{display:block;font-size:30px;color:#fff;line-height:1}
+.chip span{font-size:13px;color:#c6d6ee}
+/* live counter */
+.livebar{background:var(--red);color:#fff}
+.livebar .wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 20px}
+.dot{width:11px;height:11px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite;flex:none}
+@keyframes pulse{0%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}100%{opacity:1;transform:scale(1)}}
+.livebar .big{font-size:clamp(22px,3vw,32px);font-weight:900;font-variant-numeric:tabular-nums}
+.livebar small{color:#ffd9df;max-width:560px}
+/* sections */
+section{padding:72px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kicker{letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:900;color:var(--red)}
+section h2{font-size:clamp(29px,4.4vw,44px);margin:10px 0 14px}
+.sub{color:var(--muted);font-size:19px;max-width:820px;margin-top:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start;margin-top:34px}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 6px 24px rgba(14,34,64,.06)}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);cursor:zoom-in}
+figure img{border-radius:10px;width:100%}
+figcaption{font-size:13px;color:var(--muted);padding:10px 4px 2px}
+.badge{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;background:#fff3d6;color:#8a5a00;border:1px solid #f0d48a;vertical-align:middle}
+.badge.green{background:#e2f4ec;color:var(--green);border-color:#a9dcc8}
+.badge.red{background:#fde4e9;color:var(--red);border-color:#f3b3c0}
+.callout{border-left:6px solid var(--red);background:#fff5f6;border-radius:0 14px 14px 0;padding:18px 22px;margin:22px 0}
+.callout.navy{border-color:var(--navy);background:var(--soft)}
+.callout p{margin:0}
+.bigquote{font-size:clamp(22px,3vw,30px);font-weight:800;color:var(--navy);line-height:1.3}
+/* CSS bars */
+.bar-row{display:grid;grid-template-columns:170px 1fr 76px;gap:12px;align-items:center;margin:12px 0;font-size:14px}
+.bar-track{background:var(--soft);border-radius:999px;height:22px;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:560px){.bar-row{grid-template-columns:110px 1fr 62px}}
+/* funnel */
+.funnel{margin-top:8px}
+.funnel .frow{border-radius:12px;color:#fff;padding:16px 20px;margin:10px 0;font-weight:700}
+.funnel .frow small{display:block;font-weight:500;opacity:.85}
+/* calculator */
+.calc{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+.calc h3{color:#fff;margin-top:0}
+.calc label{display:block;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#bcd0ee;margin:18px 0 6px}
+.calc input[type=range]{width:100%;accent-color:var(--amber)}
+.calc select{width:100%;padding:12px;border-radius:10px;border:none;font-size:16px;font-weight:700}
+.calc .out{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.calc .out div{background:rgba(255,255,255,.1);border-radius:14px;padding:14px}
+.calc .out b{display:block;font-size:22px;color:#fff;font-variant-numeric:tabular-nums}
+.calc .out span{font-size:12px;color:#c6d6ee}
+.calc .note{font-size:13px;color:#aebfe0;margin-top:16px}
+/* recommendations */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.filters button{padding:9px 18px;border-radius:999px;border:2px solid var(--navy);background:#fff;font-weight:800;cursor:pointer;font-size:14px}
+.filters button.active{background:var(--navy);color:#fff}
+.rec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
+.rec{background:#fff;border:1px solid var(--line);border-top:6px solid var(--navy);border-radius:var(--radius);padding:22px;box-shadow:0 6px 20px rgba(14,34,64,.06)}
+.rec.now{border-top-color:var(--red)} .rec.next{border-top-color:var(--amber)} .rec.long{border-top-color:var(--green)}
+.rec .rid{font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--muted)}
+.rec h3{margin:6px 0 8px;font-size:19px}
+.rec p{font-size:14.5px;color:#3d4f68;margin:6px 0}
+.rec .actor{font-size:12px;font-weight:800;color:var(--navy);text-transform:uppercase;letter-spacing:.05em}
+/* audit */
+.audit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:26px}
+.audit-grid .card{text-align:center}
+.audit-grid .n{font-size:42px;font-weight:900;color:var(--red);line-height:1}
+pre.code{background:#0b1c36;color:#bfe3ff;border-radius:14px;padding:18px;overflow:auto;font-size:13.5px;line-height:1.6}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(14,34,64,.06)}
+th,td{padding:12px 14px;text-align:left;font-size:14.5px;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff}
+footer{background:var(--navy);color:#c6d6ee;padding:56px 0 40px}
+footer h3{color:#fff}
+footer a{color:#ffb3c0}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+/* lightbox */
+#lightbox{position:fixed;inset:0;background:rgba(8,18,36,.92);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+#lightbox.open{display:flex}
+#lightbox img{max-width:min(1100px,96vw);max-height:88vh;border-radius:12px;background:#fff}
+#lightbox .close{position:absolute;top:16px;right:22px;color:#fff;font-size:34px;cursor:pointer;background:none;border:none}
+@media print{nav,.livebar,.filters,#progress{display:none}.reveal{opacity:1;transform:none}section{padding:36px 0}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">2,300 <span>a day</span></a>
+    <div class="links">
+      <a href="#myth">The myth</a><a href="#education">Education</a><a href="#provinces">Provinces</a>
+      <a href="#wages">Wages</a><a href="#permits">Permits</a><a href="#remittances">Remittances</a>
+      <a href="#fixes">8 fixes</a><a href="#honest">Honest audit</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Grade 11 Economics · Secondary Research · Nepal</div>
+    <h1>Why <span class="hl">2,300 people</span> leave Nepal every day — and why unemployment isn’t the main reason</h1>
+    <p class="lede">Everyone says young Nepalis migrate because there is no work. I checked. Youth unemployment is real — but the province with the worst labour market sends among the <em>fewest</em> migrants. This is what 78 sourced statistics actually say.</p>
+    <div class="cta-row">
+      <a class="btn btn-red" href="#myth">Read the story ↓</a>
+      <a class="btn btn-ghost" href="#fixes">Skip to the 8 fixes</a>
+      <a class="btn btn-ghost" href="../05_Research_Paper/Complete_Research_Paper.md">Full 13,450-word paper</a>
+    </div>
+    <div class="stat-chips">
+      <div class="chip"><b><span data-count="22.7" data-decimals="1">0</span>%</b><span>youth unemployment (15–24), NLSS IV 2022/23</span></div>
+      <div class="chip"><b><span data-count="839266" data-decimals="0">0</span></b><span>labour permits in the peak year, 2024/25</span></div>
+      <div class="chip"><b><span data-count="28.2" data-decimals="1">0</span>%</b><span>of GDP arrives as remittances</span></div>
+      <div class="chip"><b><span data-count="78">0</span></b><span>statistics — every one sourced &amp; logged</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="livebar">
+  <div class="wrap">
+    <div class="dot"></div>
+    <div class="big" id="liveCount">0.0</div>
+    <small><strong>permits would have been issued since you opened this page</strong> — at the 2024/25 peak rate of 839,266 a year (≈ 2,300 a day · 96 an hour · 1.6 a minute). Renewals are now nearly half of all permits: migration is becoming circular, not one-way.</small>
+  </div>
+</div>
+
+<!-- 01 MYTH -->
+<section id="myth">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 01 · The denominator trick</div>
+    <h2>22.7% sounds like “a quarter of youth have no work.” It doesn’t mean that.</h2>
+    <p class="sub">An unemployment <em>rate</em> is a fraction — and the denominator matters. Only about <strong>26.5%</strong> of 15–24-year-olds are in the labour force at all (nationally ≈ 37.1%). Most young Nepalis are studying, caring for family, or outside the labour force. The correct reading is <strong>“a small labour force with a high share out of work.”</strong></p>
+    <div class="grid2">
+      <figure data-lightbox>
+        <img src="assets/charts/fig1_youth_vs_national_unemployment.png" alt="Bar chart: youth unemployment 22.7% versus national 12.6%">
+        <figcaption>Fig. 1 — Youth unemployment is 1.8× the national rate. Source: NSO, NLSS IV 2022/23 (ST01–ST02). Click to enlarge.</figcaption>
+      </figure>
+      <div>
+        <figure data-lightbox>
+          <img src="assets/charts/fig2_age_gradient.png" alt="Bar chart showing unemployment falling with age">
+          <figcaption>Fig. 2 — Risk falls sharply with age: the youngest job-seekers face the hardest search.</figcaption>
+        </figure>
+        <div class="callout navy"><p><strong>Read every rate with its base.</strong> “22.7% unemployed” and “26.5% participation” must travel together — alone, each one misleads.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 EDUCATION -->
+<section class="alt" id="education">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 02 · The paradox that reversed my hypothesis</div>
+    <h2>More education → <span style="color:var(--red)">less</span> unemployment</h2>
+    <p class="sub">The claim everyone quotes — “graduates are the most unemployed” (26.1%) — comes from an ILO study of 15–29-year-olds on pre-2018 data. NLSS IV 2022/23 says the opposite. My starting hypothesis was wrong, so I kept it in the paper — rejected, with the evidence that rejected it. <span class="badge">Grade C · pending table check</span></p>
+    <div class="grid2">
+      <div class="card">
+        <h3 style="margin-top:0">Unemployment by education &amp; income</h3>
+        <div class="bar-row"><span>Basic schooling</span><div class="bar-track"><div class="bar-fill" data-w="72" style="background:var(--red)"></div></div><b>18.1%</b></div>
+        <div class="bar-row"><span>Bachelor’s+</span><div class="bar-track"><div class="bar-fill" data-w="25" style="background:var(--navy)"></div></div><b>6.3%</b></div>
+        <div class="bar-row"><span>Poorest quintile</span><div class="bar-track"><div class="bar-fill" data-w="69" style="background:var(--red)"></div></div><b>17.2%</b></div>
+        <div class="bar-row"><span>Richest quintile</span><div class="bar-track"><div class="bar-fill" data-w="34" style="background:var(--navy)"></div></div><b>8.5%</b></div>
+        <p style="font-size:14px;color:var(--muted)">NLSS IV 2022/23 as reported secondarily (ST25–ST28) — flagged <em>pending_primary_check</em> until Tables 13.8/13.13 are read directly. Honest labels beat quiet certainty.</p>
+        <div class="callout"><p><strong>So where is the graduate problem?</strong> Many have stopped looking: 52% of secondary-educated and 28% of tertiary-educated young people are <em>outside</em> the labour force. The educated don’t queue unemployed — they withdraw, study further, or leave. <span class="badge green">Verified secondary</span></p></div>
+      </div>
+      <figure data-lightbox>
+        <img src="assets/charts/fig4_education_and_quintile.png" alt="Chart of unemployment by education level and consumption quintile">
+        <figcaption>Fig. 4 — Unemployment falls as education and income rise. Source: NLSS IV 2022/23 (ST25–ST28). Click to enlarge.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 03 PROVINCES -->
+<section id="provinces">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 03 · The provincial paradox</div>
+    <h2>The weakest labour market sends the fewest migrants</h2>
+    <p class="sub">If joblessness drove departure, Sudurpashchim — lowest employment (24.4%), lowest participation (27.9%) — would lead the outflow. It doesn’t. <strong>Leaving costs money and needs a network.</strong> The people who can afford to go are generally not the ones with no work at all.</p>
+    <div class="grid2">
+      <figure data-lightbox>
+        <img src="assets/charts/fig7_provincial_participation.png" alt="Provincial labour force participation chart">
+        <figcaption>Fig. 7 — Participation by province: Bagmati highest (45.1%), Sudurpashchim lowest (27.9%). NLSS IV (ST20–ST23).</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="assets/charts/fig8_gender_participation_gap.png" alt="Gender participation gap chart">
+        <figcaption>Fig. 8 — The largest single constraint is gender: women 24.4% vs men 52.7% nationally; Madhesh women just 16.5% (ST16–ST19).</figcaption>
+      </figure>
+    </div>
+    <div class="callout"><p class="bigquote">“Migration is not mainly an unemployment response. It responds to the wage gap, to cost, and to who already has a contact abroad.”</p></div>
+  </div>
+</section>
+
+<!-- 04 WAGES -->
+<section class="alt" id="wages">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 04 · The pull</div>
+    <h2>Same hands. 2.7× the wage.</h2>
+    <p class="sub">Nepal’s minimum wage (from 17 Jul 2025) is <strong>NPR 19,550/month</strong>. Malaysia’s minimum is ≈ NPR 53,000; Qatar’s ≈ NPR 34,000. The decision to leave is not a mystery — it is arithmetic. Try it yourself:</p>
+    <div class="grid2">
+      <figure data-lightbox>
+        <img src="assets/charts/fig6_wage_gap.png" alt="Wage gap chart: Nepal 19,550, Qatar ~34,000, Malaysia ~53,000 NPR">
+        <figcaption>Fig. 6 — Minimum wages compared (2025, approx. NPR equivalents), before recruitment &amp; living costs. Sources ST-context S12/S19.</figcaption>
+      </figure>
+      <div class="calc">
+        <h3>🧮 Gross wage-gap calculator (illustrative)</h3>
+        <label for="nepalWage">Your monthly earnings in Nepal — <span id="nepalWageVal">19,550</span> NPR</label>
+        <input type="range" id="nepalWage" min="5000" max="60000" step="250" value="19550">
+        <label for="dest">Destination minimum wage</label>
+        <select id="dest">
+          <option value="53000" data-name="Malaysia">🇲🇾 Malaysia — ≈ NPR 53,000/mo</option>
+          <option value="34000" data-name="Qatar">🇶🇦 Qatar — ≈ NPR 34,000/mo</option>
+        </select>
+        <label for="years">Years working abroad — <span id="yearsVal">3</span></label>
+        <input type="range" id="years" min="1" max="10" step="1" value="3">
+        <div class="out">
+          <div><b id="outRatio">2.7×</b><span>gross monthly wage multiple</span></div>
+          <div><b id="outMonth">+33,450</b><span>extra NPR / month (gross)</span></div>
+          <div><b id="outTotal">4.02 lakh</b><span>gross gap over the period*</span></div>
+          <div><b id="outNepalYear">2.35 lakh</b><span>you’d earn in Nepal in a year at your wage</span></div>
+        </div>
+        <p class="note">*Gross only — before recruitment fees (often debt-financed), living costs abroad, and the risk of non-payment. The paper’s point: policy should cut the cost &amp; risk of migration, not pretend the gap away. Figures from the project’s Verified Statistics register.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PERMITS -->
+<section id="permits">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 05 · Circular, not one-way</div>
+    <h2>800,000 permits a year — and nearly half are renewals</h2>
+    <p class="sub">771,319 → 741,297 → <strong>839,266</strong> → 792,187 permits (2022/23–2025/26). Renewals climbed from 35.9% to <strong>48.7%</strong> of all approvals: people go, return, and go again. Over 81% of new approvals go to the GCC + Malaysia — a narrow bet on one region. The 2021 census counted <strong>2,190,592 people abroad (7.5% of the population)</strong>.</p>
+    <figure data-lightbox>
+      <img src="assets/charts/fig3_labour_approvals.png" alt="Labour approvals by year chart">
+      <figcaption>Fig. 3 — Labour approvals (new + renewals) by fiscal year. Source: DoFE/MoLESS (ST37–ST40). Click to enlarge.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 06 REMITTANCES -->
+<section class="alt" id="remittances">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 06 · The dependence</div>
+    <h2>Remittances keep the economy afloat — and hold it back</h2>
+    <div class="grid2">
+      <div>
+        <p><strong>Rs 1,723.27 billion — 28.2% of GDP</strong> (2024/25, up from 25.3%), reaching roughly three-quarters of households. It funds consumption, offsets a trade deficit near 25% of GDP, and supports the current account.</p>
+        <p>But a famous tracker figure of 35.8% circulates widely; it could not be reconciled with the central bank series, so the paper doesn’t use it. Large inflows also pressure the tradable sector (Dutch disease): the state becomes dependent on the very outflow it says it wants to reduce.</p>
+        <div class="callout navy"><p>Three remittance ratios circulated — 25.3%, 28.2%, 35.8%. Only the central-bank series is used; the third is logged as unexplained. <strong>That is what a statistics register is for.</strong></p></div>
+      </div>
+      <figure data-lightbox>
+        <img src="assets/charts/fig5_remittances.png" alt="Remittances chart">
+        <figcaption>Fig. 5 — Remittances to Nepal. Source: Nepal Rastra Bank (see register ST-context). Click to enlarge.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 07 BROKEN MACHINE -->
+<section id="machine">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 07 · The state’s missing machinery</div>
+    <h2>The jobs service that registers no jobs</h2>
+    <div class="grid2">
+      <div class="card funnel">
+        <h3 style="margin-top:0">Prime Minister’s Employment Programme, FY 2081/82</h3>
+        <div class="frow" style="background:var(--navy);width:100%">797,725 people registered<small>Right to Employment Act guarantees work — 100 days on paper, 30 in practice</small></div>
+        <div class="frow" style="background:var(--red);width:38%">55,151 got work — 6.9%<small>Average spell: just 71.78 days</small></div>
+        <p style="font-size:14px;color:var(--muted)">The institution exists and is funded. Outcome data — not intentions — show it does not match people to jobs.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Employment Service Centres (ILO, 2025)</h3>
+        <div class="bar-row"><span>No vacancies registered</span><div class="bar-track"><div class="bar-fill" data-w="63" style="background:var(--red)"></div></div><b>63%</b></div>
+        <div class="bar-row"><span>No IT registration system</span><div class="bar-track"><div class="bar-fill" data-w="51" style="background:var(--amber)"></div></div><b>51%</b></div>
+        <p>Meanwhile ~95% of firms have fewer than 10 workers, agriculture is 61% of employment but 25% of GDP, and the formal sector has hovered near 1.2 million jobs for a decade. The constraint is job <em>creation</em> — for anyone, employed or not.</p>
+        <div class="callout"><p><strong>Diagnosis:</strong> not “youth don’t want work” and not “graduates are unemployable.” It is too few formal jobs, a wage gap of 2.7×, and a matching service that doesn’t match.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 FIXES -->
+<section class="alt" id="fixes">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 08 · What to do</div>
+    <h2>Eight fixes, sequenced by evidence</h2>
+    <p class="sub">Filter by horizon. R1 costs almost nothing and would let Nepal answer the causal question it currently cannot: <em>add “were you working before you applied?” to the labour-permit form.</em></p>
+    <div class="filters">
+      <button class="active" data-filter="all">All 8</button>
+      <button data-filter="now">⚡ Now (0–12 mo)</button>
+      <button data-filter="next">Next (1–3 yrs)</button>
+      <button data-filter="long">Long run (3–10 yrs)</button>
+    </div>
+    <div class="rec-grid" id="recGrid">
+      <article class="rec now" data-phase="now"><div class="rid">R1 · NOW</div><h3>Record pre-migration employment status</h3><p>Three questions on the permit form DoFE already processes ~800,000 times a year. Publish tabulations annually.</p><p class="actor">Actor: Dept. of Foreign Employment · Cost: negligible</p></article>
+      <article class="rec now" data-phase="now"><div class="rid">R2 · NOW → NEXT</div><h3>Make ESCs match jobs, not cash-for-work</h3><p>Vacancy registration first (63% register none), then digital systems, then counselling — the ILO five reforms in sequence.</p><p class="actor">Actor: MoLESS + local govts · Target: 37%→75% of ESCs with vacancies</p></article>
+      <article class="rec now" data-phase="now"><div class="rid">R5 · NOW</div><h3>Publish recruitment fees, then cap them</h3><p>Publish fees by agency first, enforce existing salary floors second. Cutting cost/risk — not movement.</p><p class="actor">Actor: MoLESS · Foreign Employment Board</p></article>
+      <article class="rec next" data-phase="next"><div class="rid">R3 · NEXT</div><h3>Demand-led vocational training</h3><p>Publish employment outcomes by course; co-fund apprenticeships so firms share the cost of practical skills.</p><p class="actor">Actor: CTEVT · employer associations</p></article>
+      <article class="rec next" data-phase="next"><div class="rid">R6 · NEXT</div><h3>Reintegration for 500k+ returnees a year</h3><p>Certify skills gained abroad; credit against verified remittance history; link returnees to training &amp; enterprise.</p><p class="actor">Actor: MoLESS · banks</p></article>
+      <article class="rec next" data-phase="next"><div class="rid">R8 · NEXT (instruments)</div><h3>Channel remittances — attractively, not compulsorily</h3><p>Diaspora investment instruments with real project pipelines; priority energy/transport outside the Valley.</p><p class="actor">Actor: Nepal Rastra Bank · Finance Ministry</p></article>
+      <article class="rec long" data-phase="long"><div class="rid">R4 · LONG RUN</div><h3>Female participation = biggest growth lever</h3><p>Women 24.4% vs men 52.7%; Madhesh 16.5%. Childcare, safe transport, flexible work — the education gap is largely closed.</p><p class="actor">Actor: all three tiers of govt · Cost: high, recurrent</p></article>
+      <article class="rec long" data-phase="long"><div class="rid">R7 · LONG RUN</div><h3>Soften compliance cliffs that keep firms tiny</h3><p>Replace threshold cliffs with graduated bands. Least directly evidenced here — labelled a hypothesis for further work.</p><p class="actor">Actor: Finance · MoLESS</p></article>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-top:18px">Full reasoning, indicators and risks: <a href="../06_Analysis/Recommendations.md"><code>06_Analysis/Recommendations.md</code></a>. None promises to stop migration — at 2.7× wages, Nepal will export labour for a generation.</p>
+  </div>
+</section>
+
+<!-- HONEST AUDIT -->
+<section id="honest">
+  <div class="wrap reveal">
+    <div class="kicker">Chapter 09 · The honest audit</div>
+    <h2>What I got wrong — and what this does <span style="color:var(--red)">not</span> claim</h2>
+    <p class="sub">Being able to say “here is what I could not establish, and exactly what it would take” is stronger than a confident answer nobody can source. Sixteen corrections are kept in the open.</p>
+    <div class="audit-grid">
+      <div class="card"><div class="n">16</div><p><strong>corrections documented</strong><br>incl. reversing my own hypothesis &amp; withdrawing the causal question</p></div>
+      <div class="card"><div class="n">19</div><p><strong>limitations declared</strong><br>no primary data · no employer survey · uncosted recommendations</p></div>
+      <div class="card"><div class="n">4</div><p><strong>figures still pending</strong><br>education &amp; quintile gradients await NLSS IV table check (P01–P03)</p></div>
+      <div class="card"><div class="n">0</div><p><strong>causal claims made</strong><br>no dataset links pre-migration work status to the decision to leave</p></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3 style="margin-top:0">✅ It does claim</h3>
+        <ul>
+          <li>Every statistic traced to a named source, period &amp; verification status (78 rows)</li>
+          <li>Youth UR 22.7% on a ~26.5% participation base — read together</li>
+          <li>Migration tracks wage gaps, cost &amp; networks — not joblessness alone</li>
+          <li>The employment machinery converts registrations to jobs at 6.9%</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">🚫 It does not claim</h3>
+        <ul>
+          <li>That unemployment <em>causes</em> migration (unanswerable with current data)</li>
+          <li>Any survey/interview results — instruments designed, awaiting teacher approval</li>
+          <li>Peer review, publication or institutional endorsement — read by no one but the author</li>
+          <li>Costed policies — no unit-cost data were available</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout"><p><strong>What would change my mind?</strong> A DoFE dataset linking pre-departure employment status to migration (R1), or the NLSS IV table check contradicting the education gradient. Falsifiability is stated in advance — §18.3 of the paper.</p></div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="alt" id="method">
+  <div class="wrap reveal">
+    <div class="kicker">Appendix · Method &amp; reproducibility</div>
+    <h2>Every chart regenerates from one command</h2>
+    <div class="grid2">
+      <div>
+        <p>Secondary research only: NSO NLSS IV 2022/23 · DoFE/MoLESS permit records · Nepal Rastra Bank · ILO · World Bank. 20 sources in the register, 21 APA references, comparable traps (informality measures, survey instruments, the three remittance ratios) handled explicitly instead of smoothed over.</p>
+        <table>
+          <tr><th>Deliverable</th><th>Where</th></tr>
+          <tr><td>Full paper (23 sections)</td><td><a href="../05_Research_Paper/Complete_Research_Paper.md">05_Research_Paper/</a></td></tr>
+          <tr><td>78-statistic register</td><td><a href="../03_Data_and_Statistics/Verified_Statistics.csv">Verified_Statistics.csv</a></td></tr>
+          <tr><td>Findings F1–F10</td><td><a href="../06_Analysis/Findings.md">06_Analysis/</a></td></tr>
+          <tr><td>Corrections &amp; limitations</td><td><a href="../09_Research_Audit/Mistakes_and_Corrections.md">09_Research_Audit/</a></td></tr>
+          <tr><td>Launch pack (article, posts, emails)</td><td><a href="../11_Launch_Pack/">11_Launch_Pack/</a></td></tr>
+        </table>
+      </div>
+      <div>
+        <pre class="code"># Reproduce all 8 charts from the CSV
+pip install matplotlib --break-system-packages
+cd 03_Data_and_Statistics
+python3 make_charts.py
+# → Charts/fig1 … fig8 regenerated</pre>
+        <div class="card" style="margin-top:16px">
+          <h3 style="margin-top:0">The author</h3>
+          <p><strong>Ashish Bhandari</strong>, Grade 11, Kathmandu. AI was used as a research assistant and editor; the question, the rejection of the starting hypothesis, and the withdrawal of the causal claim are the author’s — logged in <a href="../10_Research_Journal/Research_Decisions.md">Research_Decisions.md</a>. Judge the work on its evidence: every number can be checked, and the ones that couldn’t are flagged.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h3>2,300 a day — the short version</h3>
+    <p style="max-width:820px">Youth unemployment is high (22.7%) on a small labour force (~26.5%). Unemployment falls with education and income. The weakest labour-market province sends among the fewest migrants. So people leave for the 2.7× wage, when they can afford it and know someone there — and nearly half now come back and leave again. Fix the matching machine, cut migration costs, record the one missing variable, and let women participate. That’s the paper.</p>
+    <p>Built from <a href="../README.md">the full research repository</a> · Charts: <a href="../03_Data_and_Statistics/make_charts.py">make_charts.py</a> · Data: NSO NLSS IV, DoFE, NRB, ILO, World Bank (see Source Register)<br>
+    <small>Ashish Bhandari · Grade 11 economics research · Secondary research — nothing here is submitted, published or peer-reviewed.</small></p>
+  </div>
+</footer>
+
+<div id="lightbox" role="dialog" aria-label="Enlarged chart">
+  <button class="close" id="lbClose" aria-label="Close">×</button>
+  <img id="lbImg" alt="Enlarged chart">
+</div>
+
+<script>
+// Reading progress
+const prog=document.getElementById('progress');
+addEventListener('scroll',()=>{const h=document.documentElement;
+  prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+
+// Live permits counter (peak rate 839266/yr)
+const perSec=839266/365/86400, t0=Date.now(), lc=document.getElementById('liveCount');
+setInterval(()=>{lc.textContent=((Date.now()-t0)/1000*perSec).toFixed(1);},100);
+
+// Animated counters + bars + reveal
+const fmt=(v,d)=>v.toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(el=>{
+    const target=parseFloat(el.dataset.count), dec=parseInt(el.dataset.decimals||0), s=performance.now();
+    (function tick(t){const p=Math.min((t-s)/1400,1);el.textContent=fmt(target*(1-Math.pow(1-p,3)),dec);if(p<1)requestAnimationFrame(tick);})(s);
+  });
+  e.target.querySelectorAll('.bar-fill').forEach(b=>b.style.width=b.dataset.w+'%');
+  io.unobserve(e.target);
+}),{threshold:.18});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.hero [data-count]').forEach(el=>{ /* hero visible immediately */
+  const target=parseFloat(el.dataset.count), dec=parseInt(el.dataset.decimals||0), s=performance.now();
+  (function tick(t){const p=Math.min((t-s)/1600,1);el.textContent=fmt(target*(1-Math.pow(1-p,3)),dec);if(p<1)requestAnimationFrame(tick);})(s);
+});
+
+// Wage-gap calculator
+const wageEl=document.getElementById('nepalWage'), destEl=document.getElementById('dest'), yrsEl=document.getElementById('years');
+function lakh(n){ if(n>=10000000)return (n/10000000).toFixed(2)+' crore'; if(n>=100000)return (n/100000).toFixed(2)+' lakh'; return Math.round(n).toLocaleString('en-IN'); }
+function calc(){
+  const w=+wageEl.value, d=+destEl.value, y=+yrsEl.value;
+  document.getElementById('nepalWageVal').textContent=w.toLocaleString('en-IN');
+  document.getElementById('yearsVal').textContent=y;
+  document.getElementById('outRatio').textContent=(d/w).toFixed(1)+'×';
+  document.getElementById('outMonth').textContent='+'+(d-w).toLocaleString('en-IN');
+  document.getElementById('outTotal').textContent=lakh(Math.max(d-w,0)*12*y);
+  document.getElementById('outNepalYear').textContent=lakh(w*12);
+}
+[wageEl,destEl,yrsEl].forEach(el=>el.addEventListener('input',calc)); calc();
+
+// Recommendation filter
+document.querySelectorAll('.filters button').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const f=btn.dataset.filter;
+  document.querySelectorAll('.rec').forEach(r=>{
+    r.style.display=(f==='all'||r.dataset.phase===f)?'':'none';
+  });
+}));
+
+// Lightbox
+const lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg');
+document.querySelectorAll('[data-lightbox]').forEach(fig=>fig.addEventListener('click',()=>{
+  lbImg.src=fig.querySelector('img').src; lb.classList.add('open');
+}));
+document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('open'));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open');});
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open');});
+</script>
+</body>
+</html>
